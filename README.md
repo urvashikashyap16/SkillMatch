@@ -32,10 +32,11 @@ Demo logins (created by `npm run seed`, change them before any public deployment
 | Role | Email | Password |
 |---|---|---|
 | Student | demo@skillmatch.dev | demo1234 |
-| Profile and Resume (student) | Fill in details, projects and skills. The resume page builds a one-page resume with your practice record added automatically. "Download as PDF" uses the browser's print dialog |
 | Placement cell (admin) | admin@skillmatch.dev | admin1234 |
 
 The login page has one-click buttons for both.
+
+**Profile and Resume (student):** fill in details, projects and skills. The resume page builds a one-page resume with your practice record added automatically. "Download as PDF" uses the browser's print dialog.
 
 ## What's in the prototype
 
@@ -46,7 +47,6 @@ The login page has one-click buttons for both.
 | Practice (student) | Question, written answer, ideal answer, self-grade. The queue re-ranks live after each answer. Switch between a ranked list and the real heap tree and array. Filter by difficulty. Keys: 1 = right, 2 = missed, Enter = next |
 | Code (student) | Pick a problem or press "Pick for me" (the queue chooses the topic). Write JavaScript in an editor, run it against test cases in the browser, and get a pass or fail per test. A solve moves the topic in the queue. Showing the solution counts as a miss |
 | Job fair (student) | Drag or use arrows to rank booths. A ring shows skill fit. Shows your seat and time slot once matched |
-| Profile and Resume (student) | Fill in details, projects and skills. The resume page builds a one-page resume with your practice record added automatically. "Download as PDF" uses the browser's print dialog |
 | Placement cell (admin) | Add and remove booths, add 20 demo students so the room looks full |
 | Matching lab (admin) | Run the match and watch every step: ask, hold, bump, reject. Then see stable matching next to first-come first-served, and the final schedule with time slots (printable) |
 
